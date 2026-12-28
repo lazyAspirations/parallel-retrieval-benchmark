@@ -1,0 +1,14 @@
+{
+  "corpus": {
+    "n_docs": 6000,
+    "total_tokens": 480000,
+    "avg_doc_len": 80.0
+  },
+  "index_unique_terms": 6000,
+  "n_queries": 300,
+  "top_k": 10,
+  "generation_seconds": 0.309,
+  "index_build_seconds": 0.295,
+  "serial_query_seconds": 2.554,
+  "cpu_count": 4
+}
